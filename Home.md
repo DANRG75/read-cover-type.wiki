@@ -33,7 +33,7 @@ After 8 words have been shown and typed, the user is given a list of words that 
 LEARNING OUTCOMES
 -----------------
 
-Spelling words, typing and  
+Spelling words, typing and writing!
 
 THEORY
 ------
