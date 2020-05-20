@@ -1,6 +1,6 @@
 # READ COVER TYPE!
 
-A simple spelling program for the BBC Microcomputer Model B based on the National Curriculum for England KS2 (Junior School) wordlists that cover words that do not follow standard patterns of written English.
+A simple spelling program for the BBC Microcomputer Model B based on the National Curriculum for England Key Stage 2 (Years 4-6) Word Lists that cover words that do not follow the standard patterns of written English.
 
 The programme follows the familiar Read, Cover, Write methodology, and is an un-timed test (often the challenge of finding the right letter on the keyboard is harder than the actual spelling of the word) of ten words.
 
